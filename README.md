@@ -37,22 +37,22 @@ Total: **260,449** lines of code across **1244** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 75,248 · **Forks**: 6,795 · **Open issues**: 222 · **Contributors**: 111
+- **Stars**: 75,418 · **Forks**: 6,811 · **Open issues**: 223 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 198 · **Open PRs**: 306 · **Closed issues**: 84 · **Open issues**: 138 · **Commits**: 893
+- **Releases**: 3 · **Merged PRs**: 198 · **Open PRs**: 305 · **Closed issues**: 84 · **Open issues**: 139 · **Commits**: 893
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 134 | 0 | 35 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 189 | 0 | 54 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 263 | 2 | 84 | 0 |
-| last180d | 2026-06-25 | 1 | 32 | 285 | 11 | 105 | 42 |
-| 360d | 2025-12-27 | 3 | 198 | 301 | 84 | 138 | 686 |
-| last720d | 2025-01-01 | 3 | 198 | 301 | 84 | 138 | 893 |
+| 30d | 2026-11-23 | 0 | 0 | 127 | 0 | 34 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 187 | 0 | 53 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 261 | 2 | 85 | 0 |
+| last180d | 2026-06-26 | 0 | 32 | 284 | 11 | 105 | 42 |
+| 360d | 2025-12-28 | 3 | 198 | 300 | 84 | 139 | 686 |
+| last720d | 2025-01-02 | 3 | 198 | 300 | 84 | 139 | 893 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for CLI-Anything lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:31Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:56:59Z._
